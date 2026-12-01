@@ -2,9 +2,9 @@
 
 <img src="https://github.com/dakshayani-konda.png" width="140" style="border-radius:50%" />
 
-# Dakshayani Konda
+# Konda Dakshayani
 
-### Salesforce Platform Developer · Java · Full-Stack Web Development
+### Salesforce Platform Developer I · Java · Web Development
 
 <p>
   <a href="https://linkedin.com/in/dakshayani-konda" style="text-decoration:none;">
